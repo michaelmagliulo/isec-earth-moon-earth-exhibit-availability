@@ -1,0 +1,24 @@
+# Local Python environments
+.venv/
+venv/
+venv_moon/
+
+# Python/Jupyter generated files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary output and logs
+*.log
+tmp/
+temp/

@@ -1,0 +1,10 @@
+skyfield
+pytz
+tabulate
+requests
+meteostat
+pandas
+matplotlib
+dfply
+geopy
+notebook
